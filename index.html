@@ -94,6 +94,24 @@ table{border-collapse:collapse;width:100%}
 .links a::after{content:"↗";font-weight:700;color:var(--mut);flex:none}
 .links a.gr{background:var(--soft)}
 .links small{display:block;color:var(--mut);font-size:13px}
+.lk{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+.lk:hover{border-color:var(--ink)}
+.links{align-items:start}
+.links .lk a{border:0;border-radius:0;min-height:64px}
+.lk.ok{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--bg))}
+.lk.no{border-color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--bg))}
+.lk.ok a,.lk.no a{background:transparent}
+.lk.ok a::after{content:"✓";color:var(--ok);font-size:20px}
+.lk.no a::after{content:"✗";color:var(--bad);font-size:20px}
+.ask{display:flex;flex-wrap:wrap;gap:8px;padding:10px;border-top:1px solid var(--line)}
+.ask[hidden]{display:none}
+.ask span{flex:0 0 100%;font-weight:700}
+.ask button{flex:1;min-height:44px;padding:6px 10px;border-radius:10px;border:2px solid;font:700 15px/1.2 var(--f);cursor:pointer}
+.ask .y{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.ask .n{background:var(--bg);border-color:var(--bad);color:var(--bad)}
+.ask .rm{flex:0 0 100%;min-height:36px;border:0;background:none;color:var(--mut);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.ask .rm[hidden]{display:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:28px}
 .pn a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);text-decoration:none;font-weight:600}
 .pn a:hover{border-color:var(--ink)}
@@ -1195,6 +1213,44 @@ table{border-collapse:collapse;width:100%}
     else if (e.key === 'ArrowRight' && t.isOpen()) { e.preventDefault(); t.grade(true); }
     else if (e.key === 'ArrowLeft' && t.isOpen()) { e.preventDefault(); t.grade(false); }
   });
+
+  /* ---------- Übungslinks: gemacht / nicht gemacht ---------- */
+  const LS = load('eh-links-v1', {});
+  const paints = {};
+  const repaint = href => (paints[href] || []).forEach(p => p());
+  document.querySelectorAll('.links a[href^="https://www.englisch-hilfen.de/"]').forEach(a => {
+    const href = a.getAttribute('href');
+    const box = document.createElement('div');
+    box.className = 'lk';
+    a.parentNode.insertBefore(box, a);
+    box.appendChild(a);
+    const st = document.createElement('span');
+    st.className = 'vh';
+    a.appendChild(st);
+    const ask = document.createElement('div');
+    ask.className = 'ask';
+    ask.hidden = true;
+    ask.innerHTML = '<span>Geschafft?</span><button type="button" class="y">✓ Gemacht</button><button type="button" class="n">✗ Nicht gemacht</button><button type="button" class="rm" hidden>Markierung entfernen</button>';
+    box.appendChild(ask);
+    (paints[href] = paints[href] || []).push(() => {
+      const s = LS[href];
+      box.classList.toggle('ok', s === 'ok');
+      box.classList.toggle('no', s === 'no');
+      st.textContent = s === 'ok' ? ' – gemacht' : s === 'no' ? ' – nicht gemacht' : '';
+    });
+    const open = () => { ask.querySelector('.rm').hidden = !LS[href]; ask.hidden = false; };
+    a.addEventListener('click', open);
+    a.addEventListener('auxclick', e => { if (e.button === 1) open(); });
+    ask.addEventListener('click', e => {
+      const b = e.target.closest('button');
+      if (!b) return;
+      if (b.classList.contains('rm')) delete LS[href]; else LS[href] = b.classList.contains('y') ? 'ok' : 'no';
+      save('eh-links-v1', LS);
+      ask.hidden = true;
+      repaint(href);
+    });
+  });
+  Object.keys(paints).forEach(repaint);
 }
 </script>
 </body>
