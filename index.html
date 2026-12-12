@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Englisch-Test Grammatik</title>
+<meta name="claude:search" content="Ruhige Lernseite für einen Englisch-Test mit Tabs: jede Zeitform (past simple, past progressive, present perfect simple, present perfect progressive, past perfect) und reported speech hat eine eigene Seite mit Zeitstrahl, Regeln, Fehlern und Übungslinks zu englisch-hilfen.de. Dazu Vokabel-Karteikarten für Unit 3 und Unit 4 und ein Trainer für unregelmäßige Verben. Farben: blau für Vergangenheit, grün für Gegenwart, pink-lila für Vorvergangenheit. Study guide, flashcards, irregular verbs quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141414);--ink:light-dark(#151515,#efefef);--mut:light-dark(#5c5c5c,#a5a5a5);--soft:light-dark(#f4f4f2,#1f1f1f);--line:light-dark(#dedede,#363636);--ps:#2563EB;--pp:#60A5FA;--pf:#16A34A;--pfp:#4ADE80;--pa:#C026D3;--rs:#D97706;--vo:#0D9488;--iv:#14B8A6;--ok:light-dark(#15803d,#4ade80);--bad:light-dark(#c62828,#ff7b72);--f:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--f);overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,h4{line-height:1.1;margin:0}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:8px}
+b,strong{font-weight:700}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.col{max-width:880px;margin:0 auto}
+.mut{color:var(--mut)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--c);flex:none}
+button{font-family:var(--f)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--ps);outline-offset:2px}
+
+/* Kopf */
+.top{background:var(--bg);border-bottom:1px solid var(--line)}
+@media(min-width:701px){.top{position:sticky;top:0;z-index:10}}
+.top .col{max-width:1240px}
+.r1{display:flex;align-items:center;flex-wrap:wrap;gap:6px 20px;min-height:64px;padding-block:8px}
+.brand{font-weight:800;font-size:21px;letter-spacing:-.01em;text-decoration:none}
+.main{display:flex;gap:4px;flex:1;justify-content:center}
+.main a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border-radius:10px;text-decoration:none;font-weight:600;font-size:16px;color:var(--mut)}
+.main a:hover{color:var(--ink)}
+.main a[aria-current=page]{color:var(--ink);background:var(--soft);box-shadow:inset 0 -3px 0 var(--ink)}
+.when{color:var(--mut);font-size:14px;white-space:nowrap}
+.when b{color:var(--ink)}
+.sub{border-top:1px solid var(--line)}
+.sub[hidden]{display:none}
+.topics{display:flex;gap:6px;overflow-x:auto;padding-block:8px;scrollbar-width:thin}
+.topics a{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border-radius:999px;border:2px solid transparent;text-decoration:none;font-weight:600;font-size:15px;color:var(--mut)}
+.topics a:hover{color:var(--ink)}
+.topics a[aria-current=page]{color:var(--ink);border-color:var(--c);background:var(--soft)}
+@media(max-width:700px){.main{order:3;flex:0 0 100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.main a{padding:8px 4px;font-size:14px;text-align:center;line-height:1.2}.when{margin-left:auto}}
+
+/* Zeitform-Kopf */
+.head{position:relative;isolation:isolate;padding-block:30px 22px}
+.head::before{content:"";position:absolute;inset:0;background:var(--c);opacity:.12;z-index:-1}
+:root[data-theme=dark] .head::before{opacity:.2}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .head::before{opacity:.2}}
+.fam{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;margin-bottom:8px}
+h2{font-size:clamp(34px,5vw,48px);font-weight:800;letter-spacing:-.02em;line-height:1.05}
+.rule{font-size:19px;margin:10px 0 14px;max-width:40em}
+.formula{display:inline-block;font-size:21px;font-weight:700;padding:8px 16px;border-radius:12px;background:var(--bg);border:2px solid var(--c)}
+svg.tl{display:block;width:100%;height:140px;margin:14px 0 4px}
+.ex{font-size:18px;margin:0}
+.ex i{display:block;font-style:normal;color:var(--mut);font-size:16px}
+
+/* Inhalt */
+.body{padding-block:8px 40px}
+.sec{padding-block:24px;border-top:1px solid var(--line)}
+.sec:first-child{border-top:0}
+h3{font-size:22px;font-weight:800;margin-bottom:12px}
+.sec h4{font-size:17px;margin:16px 0 6px}
+.eg{display:block}
+.eg i{display:block;font-style:normal;color:var(--mut);font-size:15px}
+.eg + .eg{margin-top:6px}
+table{border-collapse:collapse;width:100%}
+.form th{width:44px;font-size:22px;font-weight:800;text-align:center;vertical-align:top;padding:9px 4px}
+.form td{padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.form tr:last-child td{border-bottom:0}
+.rules{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}
+.rules dt{font-weight:700}
+.rules dd{margin:0;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--soft);font-size:16px}
+.box{border:2px solid var(--line);border-radius:14px;padding:16px 20px;margin-top:14px}
+.box > b:first-child{display:block;margin-bottom:6px}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.cmp > div{border-radius:14px;padding:16px 18px;background:var(--soft)}
+.cmp h4{margin:0 0 8px;font-size:17px;display:flex;align-items:center;gap:8px}
+.err{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 24px}
+.err li{margin:0;padding:10px 0;border-bottom:1px solid var(--line)}
+.err s{color:var(--bad);text-decoration-thickness:2px;display:block}
+.err s::before{content:"✗\00a0";display:inline-block;text-decoration:none}
+.err span{display:block;color:var(--ok);font-weight:600}
+.err span::before{content:"✓\00a0"}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}
+.links a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;text-decoration:none;font-weight:500;line-height:1.35}
+.links a:hover{border-color:var(--ink)}
+.links a::after{content:"↗";font-weight:700;color:var(--mut);flex:none}
+.links a.gr{background:var(--soft)}
+.links small{display:block;color:var(--mut);font-size:13px}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:28px}
+.pn a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);text-decoration:none;font-weight:600}
+.pn a:hover{border-color:var(--ink)}
+.pn a:last-child{margin-left:auto}
+
+/* Reported speech */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;counter-reset:s;margin:0;padding:0;list-style:none}
+.steps li{margin:0;padding:12px 14px;border-radius:12px;background:var(--soft);counter-increment:s;font-weight:600;line-height:1.35;font-size:16px}
+.steps li::before{content:"Schritt " counter(s);display:block;font-size:13px;font-weight:600;color:var(--mut);margin-bottom:4px}
+.shift{display:grid;gap:8px}
+.shift > div{display:grid;grid-template-columns:minmax(0,1fr) 26px minmax(0,1fr);align-items:center;gap:6px 8px;padding:10px 14px;border-radius:12px;background:var(--soft)}
+.shift .f,.shift .t{font-weight:700}
+.shift .ar{text-align:center;font-weight:800;font-size:19px}
+.shift .x{grid-column:1/-1;color:var(--mut);font-size:15px}
+.shift .x b{color:var(--ink)}
+.tw{overflow-x:auto}
+.tt th,.tt td{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tt th{font-size:14px;color:var(--mut);font-weight:600}
+
+/* Start */
+.zones{display:grid;gap:10px;margin:6px 0 4px}
+.zr,.zl{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);align-items:center;gap:12px}
+.zr span{font-weight:600;font-size:15px;line-height:1.3}
+.trk{position:relative;height:22px;border-radius:99px;background:var(--soft)}
+.trk i{position:absolute;top:0;bottom:0;border-radius:99px;background:var(--c)}
+.trk::after{content:"";position:absolute;left:84%;top:-6px;bottom:-6px;width:3px;background:var(--ink);border-radius:2px}
+.zl{font-size:13px;color:var(--mut)}
+.zl div{position:relative;height:18px}
+.zl em{position:absolute;font-style:normal;white-space:nowrap}
+.tcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.tcards a{display:block;padding:16px 18px;border-radius:14px;border:1px solid var(--line);text-decoration:none;position:relative;isolation:isolate;overflow:hidden}
+.tcards a::before{content:"";position:absolute;inset:0;background:var(--c);opacity:.1;z-index:-1}
+.tcards a:hover{border-color:var(--ink)}
+.tcards b{display:flex;align-items:center;gap:8px;font-size:18px}
+.tcards span:not(.dot){display:block;font-weight:600;margin-top:6px}
+.tcards small{display:block;color:var(--mut);font-size:15px;margin-top:2px}
+.plan{display:grid;gap:8px}
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:10px 14px;border-radius:12px;background:var(--soft)}
+.row a{font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
+.row a:hover{text-decoration:underline}
+.tg{display:flex;gap:8px;flex-wrap:wrap}
+.tg button{min-height:44px;padding:8px 13px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px/1.2 var(--f);cursor:pointer}
+.tg button[data-v=ok][aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.tg button[data-v=todo][aria-pressed=true]{background:var(--rs);border-color:var(--rs);color:#111}
+
+/* Trainer */
+.trainer{max-width:640px;margin:0 auto}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px 18px;margin-bottom:18px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;flex-wrap:wrap}
+.seg button{min-height:44px;padding:8px 14px;border:0;background:var(--bg);color:var(--ink);font:600 15px/1.2 var(--f);cursor:pointer}
+.seg button + button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.stat{display:flex;justify-content:space-between;gap:10px;color:var(--mut);font-size:15px}
+.prog{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin:6px 0 14px}
+.prog i{display:block;height:100%;width:0;background:var(--c,var(--ok));transition:width .25s}
+.head .ctrl{margin:16px 0 0}
+.head .trainer{margin:18px 0 6px}
+.head .card{background:var(--bg)}
+.head .formula + .trainer{margin-top:22px}
+@media(prefers-reduced-motion:reduce){.prog i{transition:none}}
+.card{display:block;width:100%;min-height:250px;border:2px solid var(--line);border-radius:18px;background:var(--soft);color:var(--ink);padding:30px 22px;text-align:center;cursor:pointer;font:inherit}
+.card span{display:block}
+.card .q{font-size:clamp(28px,6vw,40px);font-weight:800;line-height:1.15;overflow-wrap:anywhere}
+.card .h{color:var(--mut);margin-top:10px;font-size:16px}
+.card .a{margin-top:22px;padding-top:18px;border-top:2px dashed var(--line);font-size:clamp(22px,4.6vw,30px);font-weight:700;line-height:1.25}
+.card .a .x{font-size:16px;font-weight:400;color:var(--mut);margin-top:10px;line-height:1.45}
+.card .a[hidden]{display:none}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.acts button{min-height:56px;border-radius:14px;font:700 18px/1.2 var(--f);cursor:pointer;border:2px solid}
+.acts button[hidden]{display:none}
+.acts .fl{grid-column:1/-1;background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.acts .no{background:var(--bg);color:var(--bad);border-color:var(--bad)}
+.acts .yes{background:var(--ok);color:var(--bg);border-color:var(--ok)}
+.fin{text-align:center;padding:28px 20px;border:2px solid var(--line);border-radius:18px}
+.fin .big{font-size:28px;font-weight:800;margin-bottom:6px}
+.fin .acts{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.fin .acts button{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fin .acts button.sec2{background:var(--bg);color:var(--ink);border-color:var(--line)}
+.fin ul{list-style:none;padding:0;margin:16px 0 0;text-align:left}
+.fin li{padding:6px 0;border-bottom:1px solid var(--line);margin:0}
+.wl h4{margin:26px 0 4px;font-size:17px;display:flex;gap:10px;align-items:baseline}
+.wl h4:first-child{margin-top:14px}
+.wl h4 .mut{font-weight:500;font-size:14px}
+.wl .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px 20px;padding:9px 0;border-bottom:1px solid var(--line)}
+.wl .w i{grid-column:1/-1;font-style:normal;color:var(--mut);font-size:15px}
+@media(max-width:600px){.wl .w{grid-template-columns:minmax(0,1fr)}}
+.forms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.forms > div{border-radius:14px;padding:16px 18px;background:var(--soft)}
+.forms b{display:flex;align-items:center;gap:6px;font-size:15px}
+.forms .big{display:block;font-size:30px;font-weight:800;margin:6px 0 4px}
+.forms small{display:block;color:var(--mut);font-size:15px;line-height:1.5}
+.forms small b{display:inline;color:var(--ink);font-size:inherit}
+.search{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:12px 0}
+.search input{font:16px var(--f);padding:10px 14px;min-height:46px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);width:min(100%,340px)}
+.vt th{text-align:left;font-size:14px;color:var(--mut);font-weight:600;padding:8px 6px;border-bottom:2px solid var(--ink)}
+.vt td{padding:7px 6px;border-bottom:1px solid var(--line)}
+.vt td:nth-child(2),.vt td:nth-child(3){font-weight:700}
+.vt td:last-child{color:var(--mut)}
+@media(max-width:600px){.zr,.zl{grid-template-columns:minmax(0,7.5em) minmax(0,1fr)}table{font-size:15px}.vt{font-size:14px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="band"><div class="col r1">
+    <a class="brand" href="#start">Englisch-Test</a>
+    <nav class="main" aria-label="Bereiche">
+      <a href="#start" data-sec="start">Start</a>
+      <a href="#past-simple" data-sec="grammar" id="gramLink">Grammatik</a>
+      <a href="#vocab" data-sec="vocab">Vokabeln</a>
+      <a href="#verbs" data-sec="verbs">Irregular verbs</a>
+    </nav>
+    <span class="when">Test am 16.12. · <b id="left">Testtag</b></span>
+  </div></div>
+  <div class="sub band" id="gramNav" hidden><nav class="col topics" aria-label="Grammatik-Themen">
+    <a href="#past-simple" style="--c:var(--ps)"><span class="dot"></span>Past simple</a>
+    <a href="#past-progressive" style="--c:var(--pp)"><span class="dot"></span>Past progressive</a>
+    <a href="#present-perfect" style="--c:var(--pf)"><span class="dot"></span>Present perfect simple</a>
+    <a href="#present-perfect-progressive" style="--c:var(--pfp)"><span class="dot"></span>Present perfect progressive</a>
+    <a href="#past-perfect" style="--c:var(--pa)"><span class="dot"></span>Past perfect</a>
+    <a href="#reported-speech" style="--c:var(--rs)"><span class="dot"></span>Reported speech</a>
+  </nav></div>
+</header>
+
+<main>
+
+<!-- ================= START ================= -->
+<section class="view" data-view="start">
+  <div class="band body">
+    <div class="col">
+      <div class="sec">
+        <h3>Zeitstrahl</h3>
+        <div class="zones">
+          <div class="zr"><span>Past perfect</span><div class="trk"><i style="--c:var(--pa);left:2%;width:24%"></i></div></div>
+          <div class="zr"><span>Past simple &amp; progressive</span><div class="trk"><i style="--c:var(--ps);left:28%;width:34%"></i></div></div>
+          <div class="zr"><span>Present perfect simple &amp; progressive</span><div class="trk"><i style="--c:var(--pf);left:50%;width:34%"></i></div></div>
+          <div class="zl"><span></span><div><em style="left:2%">früher</em><em style="left:84%;transform:translateX(-50%);font-weight:700;color:var(--ink)">jetzt</em></div></div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <h3>Alle Zeitformen auf einen Blick</h3>
+        <div class="tcards">
+          <a href="#past-simple" style="--c:var(--ps)"><b><span class="dot"></span>Past simple</b><span>Verb + -ed / 2. Form</span><small>abgeschlossen, Zeitpunkt bekannt</small></a>
+          <a href="#past-progressive" style="--c:var(--pp)"><b><span class="dot"></span>Past progressive</b><span>was / were + -ing</span><small>war gerade im Gange</small></a>
+          <a href="#present-perfect" style="--c:var(--pf)"><b><span class="dot"></span>Present perfect simple</b><span>have / has + 3. Form</span><small>Ergebnis zählt jetzt</small></a>
+          <a href="#present-perfect-progressive" style="--c:var(--pfp)"><b><span class="dot"></span>Present perfect progressive</b><span>have / has been + -ing</span><small>dauert bis jetzt – wie lange?</small></a>
+          <a href="#past-perfect" style="--c:var(--pa)"><b><span class="dot"></span>Past perfect</b><span>had + 3. Form</span><small>vor etwas anderem in der Vergangenheit</small></a>
+          <a href="#reported-speech" style="--c:var(--rs)"><b><span class="dot"></span>Reported speech</b><span>Zeit einen Schritt zurück</span><small>statements, questions, orders</small></a>
+        </div>
+      </div>
+
+      <div class="sec">
+        <h3>Mein Lernplan</h3>
+        <div class="plan" id="plan">
+          <div class="row" data-k="vocab3"><a href="#vocab">Vokabeln Unit 3 „New York“</a><div class="tg"><button data-v="ok" aria-pressed="false">Kann ich schon</button><button data-v="todo" aria-pressed="false">Muss ich noch üben</button></div></div>
+          <div class="row" data-k="vocab4"><a href="#vocab">Vokabeln Unit 4 „A working life“</a><div class="tg"><button data-v="ok" aria-pressed="false">Kann ich schon</button><button data-v="todo" aria-pressed="false">Muss ich noch üben</button></div></div>
+          <div class="row" data-k="verbs"><a href="#verbs">Irregular verbs</a><div class="tg"><button data-v="ok" aria-pressed="false">Kann ich schon</button><button data-v="todo" aria-pressed="false">Muss ich noch üben</button></div></div>
+          <div class="row" data-k="past-simple"><a href="#past-simple"><span class="dot" style="--c:var(--ps)"></span>Past simple</a><div class="tg"><button data-v="ok" aria-pressed="false">Kann ich schon</button><button data-v="todo" aria-pressed="false">Muss ich noch üben</button></div></div>
+          <div class="row" data-k="past-progressive"><a href="#past-progressive"><span class="dot" style="--c:var(--pp)"></span>Past progressive</a><div class="tg"><button data-v="ok" aria-pressed="false">Kann ich schon</button><button data-v="todo" aria-pressed="false">Muss ich noch üben</button></div></div>
+          <div class="row" data-k="present-perfect"><a href="#present-perfect"><span class="dot" style="--c:var(--pf)"></span>Present perfect simple</a><div class="tg"><button data-v="ok" aria-pressed="false">Kann ich schon</button><button data-v="todo" aria-pressed="false">Muss ich noch üben</button></div></div>
+          <div class="row" data-k="present-perfect-progressive"><a href="#present-perfect-progressive"><span class="dot" style="--c:var(--pfp)"></span>Present perfect progressive</a><div class="tg"><button data-v="ok" aria-pressed="false">Kann ich schon</button><button data-v="todo" aria-pressed="false">Muss ich noch üben</button></div></div>
+          <div class="row" data-k="past-perfect"><a href="#past-perfect"><span class="dot" style="--c:var(--pa)"></span>Past perfect</a><div class="tg"><button data-v="ok" aria-pressed="false">Kann ich schon</button><button data-v="todo" aria-pressed="false">Muss ich noch üben</button></div></div>
+          <div class="row" data-k="reported-speech"><a href="#reported-speech"><span class="dot" style="--c:var(--rs)"></span>Reported speech</a><div class="tg"><button data-v="ok" aria-pressed="false">Kann ich schon</button><button data-v="todo" aria-pressed="false">Muss ich noch üben</button></div></div>
+        </div>
+        <p class="mut" style="margin-top:10px"><b id="sum">0 von 9 sicher.</b></p>
+      </div>
+
+      <div class="sec">
+        <h3>Alle Zeiten gemischt üben</h3>
+        <div class="links">
+          <a href="https://www.englisch-hilfen.de/uebungen/zeiten/gemischt.htm" target="_blank" rel="noopener">Zeitformen gemischt – Übung 1</a>
+          <a href="https://www.englisch-hilfen.de/uebungen/zeiten/gemischt2.htm" target="_blank" rel="noopener">Zeitformen gemischt – Übung 2</a>
+          <a href="https://www.englisch-hilfen.de/uebungen/zeiten/signalwoerter_zeitformen.htm" target="_blank" rel="noopener">Signalwörter – Zeitformen</a>
+          <a href="https://www.englisch-hilfen.de/uebungen/zeiten/zeitformen_erkennen1.htm" target="_blank" rel="noopener">Zeitformen erkennen</a>
+        </div>
+      </div>
+      <div class="pn"><a href="#past-simple">Los geht's: Past simple →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PAST SIMPLE ================= -->
+<section class="view" data-view="past-simple" style="--c:var(--ps)" hidden>
+  <div class="head band"><div class="col">
+    <p class="fam"><span class="dot"></span>Vergangenheit</p>
+    <h2>Past simple</h2>
+    <p class="rule">Etwas ist in der Vergangenheit passiert und ist abgeschlossen.</p>
+    <span class="formula">Verb + -ed &nbsp;oder&nbsp; 2. Form</span>
+    <svg class="tl" data-tl="ps" role="img" aria-label="Zeitstrahl: ein Punkt in der Vergangenheit"></svg>
+    <p class="ex">I <b>watched</b> a film yesterday.<i>Ich habe gestern einen Film angeschaut.</i></p>
+  </div></div>
+  <div class="band body"><div class="col">
+    <div class="sec">
+      <h3>Wann benutzt man es?</h3>
+      <ul>
+        <li>Abgeschlossene Handlung, oft mit Zeitangabe.<span class="eg">We <b>visited</b> New York last summer.</span></li>
+        <li>Mehrere Handlungen nacheinander, zum Beispiel in einer Geschichte.<span class="eg">She <b>got up</b>, <b>had</b> breakfast and <b>left</b> the house.</span></li>
+        <li>Gewohnheiten in der Vergangenheit.<span class="eg">I <b>played</b> football every Saturday when I was ten.</span></li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h3>So bildest du es</h3>
+      <table class="form"><tbody>
+        <tr><th aria-label="bejaht">+</th><td>regelmäßig: Verb + <b>-ed</b> → I <b>worked</b>.<br>unregelmäßig: 2. Form → she <b>went</b>, they <b>saw</b><br><span class="mut">gleiche Form für alle Personen</span></td></tr>
+        <tr><th aria-label="verneint">−</th><td><b>didn't</b> + Grundform → I <b>didn't work</b>. She <b>didn't go</b>.</td></tr>
+        <tr><th aria-label="Frage">?</th><td><b>Did</b> + Subjekt + Grundform → <b>Did</b> you <b>work</b>? Where <b>did</b> she <b>go</b>?<br><span class="mut">Kurzantwort: Yes, I did. / No, I didn't.</span></td></tr>
+      </tbody></table>
+      <div class="box"><b>Achtung bei be</b>I/he/she/it <b>was</b> · you/we/they <b>were</b> · <b>wasn't</b> / <b>weren't</b> · <b>Were</b> you at home? – hier ohne did!</div>
+    </div>
+    <div class="sec">
+      <h3>Schreibregeln für -ed</h3>
+      <dl class="rules">
+        <dt>live → lived</dt><dd>stummes e: nur -d</dd>
+        <dt>study → studied</dt><dd>Konsonant + y → -ied</dd>
+        <dt>play → played</dt><dd>Vokal + y → -ed</dd>
+        <dt>stop → stopped</dt><dd>kurzer, betonter Vokal + 1 Konsonant: verdoppeln</dd>
+      </dl>
+      <p style="margin-top:12px">Unregelmäßige Verben musst du auswendig lernen → <a href="#verbs"><b>Irregular verbs üben</b></a></p>
+    </div>
+    <div class="sec">
+      <h3>Signalwörter</h3>
+      <div class="chips"><span>yesterday</span><span>last week / month / year</span><span>… ago</span><span>in 2020</span><span>when I was young</span><span>first, then, after that</span></div>
+    </div>
+    <div class="sec">
+      <h3>Typische Fehler</h3>
+      <ul class="err">
+        <li><s>I didn't went to school.</s><span>I didn't go to school.</span></li>
+        <li><s>Did you saw the film?</s><span>Did you see the film?</span></li>
+        <li><s>He stoped the car.</s><span>He stopped the car.</span></li>
+        <li><s>Did you were at home?</s><span>Were you at home?</span></li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h3>Üben auf englisch-hilfen.de</h3>
+      <div class="links">
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/simple_past_aussage2.htm" target="_blank" rel="noopener">Bejahte Aussagesätze im Simple Past</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/simple_past_verneinung_saetze.htm" target="_blank" rel="noopener">Simple Past – Verneinung von Sätzen</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/fragen/simple_past.htm" target="_blank" rel="noopener">Fragen im Simple Past</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/simple_past_mix.htm" target="_blank" rel="noopener">Sätze und Fragen im Simple Past</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/signalwoerter_simple_past.htm" target="_blank" rel="noopener">Signalwörter im Simple Past</a>
+        <a href="https://www.englisch-hilfen.de/complex_tests/simple_past1/index.php" target="_blank" rel="noopener">Simple Past – großer Test</a>
+        <a class="gr" href="https://www.englisch-hilfen.de/grammar/sim_past.htm" target="_blank" rel="noopener"><span>Simple Past<small>Erklärung</small></span></a>
+      </div>
+    </div>
+    <div class="pn"><a href="#start">← Start</a><a href="#past-progressive">Past progressive →</a></div>
+  </div></div>
+</section>
+
+<!-- ================= PAST PROGRESSIVE ================= -->
+<section class="view" data-view="past-progressive" style="--c:var(--pp)" hidden>
+  <div class="head band"><div class="col">
+    <p class="fam"><span class="dot"></span>Vergangenheit</p>
+    <h2>Past progressive</h2>
+    <p class="rule">Eine Handlung war zu einem Zeitpunkt in der Vergangenheit gerade im Gange.</p>
+    <span class="formula">was / were + Verb-ing</span>
+    <svg class="tl" data-tl="pp" role="img" aria-label="Zeitstrahl: lange Handlung in der Vergangenheit, unterbrochen von einem kurzen Ereignis"></svg>
+    <p class="ex">I <b>was watching</b> TV when the phone <b>rang</b>.<i>Ich sah gerade fern, als das Telefon klingelte.</i></p>
+  </div></div>
+  <div class="band body"><div class="col">
+    <div class="sec">
+      <h3>Wann benutzt man es?</h3>
+      <ul>
+        <li>Eine Handlung war zu einem bestimmten Zeitpunkt gerade im Gange.<span class="eg">At 8 o'clock last night I <b>was doing</b> my homework.</span></li>
+        <li>Eine längere Handlung wird von einer kurzen Handlung (past simple) unterbrochen.<span class="eg">I <b>was walking</b> home when it <b>started</b> to rain.</span></li>
+        <li>Zwei Handlungen liefen gleichzeitig ab.<span class="eg">While Dad <b>was cooking</b>, the kids <b>were playing</b>.</span></li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h3>So bildest du es</h3>
+      <table class="form"><tbody>
+        <tr><th aria-label="bejaht">+</th><td>I/he/she/it <b>was working</b>.<br>you/we/they <b>were working</b>.</td></tr>
+        <tr><th aria-label="verneint">−</th><td>He <b>wasn't working</b>. They <b>weren't working</b>.</td></tr>
+        <tr><th aria-label="Frage">?</th><td><b>Was</b> he <b>working</b>? What <b>were</b> you <b>doing</b>?<br><span class="mut">Kurzantwort: Yes, he was. / No, they weren't.</span></td></tr>
+      </tbody></table>
+    </div>
+    <div class="sec">
+      <h3>Schreibregeln für -ing</h3>
+      <dl class="rules">
+        <dt>make → making</dt><dd>stummes e fällt weg</dd>
+        <dt>sit → sitting</dt><dd>kurzer, betonter Vokal + 1 Konsonant: verdoppeln</dd>
+        <dt>lie → lying</dt><dd>ie → y</dd>
+      </dl>
+      <div class="box"><b>Zustandsverben haben keine -ing-Form</b>know, like, love, hate, want, need, believe, understand, belong, own → I <b>knew</b> the answer. (nicht: I was knowing)</div>
+    </div>
+    <div class="sec">
+      <h3>Signalwörter</h3>
+      <div class="chips"><span>while</span><span>as</span><span>at that moment</span><span>at 6 o'clock yesterday</span><span>all evening</span></div>
+    </div>
+    <div class="sec">
+      <h3>Past simple oder past progressive?</h3>
+      <div class="cmp">
+        <div>
+          <h4>Lange + kurze Handlung</h4>
+          <span class="eg">I <b>was watching</b> TV when the phone <b>rang</b>.</span>
+          <span class="eg">While I <b>was watching</b> TV, the phone <b>rang</b>.</span>
+          <p class="mut" style="margin:8px 0 0">while + past progressive (lang) · when + past simple (kurz)</p>
+        </div>
+        <div>
+          <h4>Gleicher Anfang, andere Bedeutung</h4>
+          <span class="eg">When Mum came home, I <b>was cooking</b> dinner.<i>Ich war schon mitten beim Kochen.</i></span>
+          <span class="eg">When Mum came home, I <b>cooked</b> dinner.<i>Zuerst kam Mum heim, danach habe ich gekocht.</i></span>
+        </div>
+      </div>
+    </div>
+    <div class="sec">
+      <h3>Typische Fehler</h3>
+      <ul class="err">
+        <li><s>They was playing football.</s><span>They were playing football.</span></li>
+        <li><s>I was knowing the answer.</s><span>I knew the answer.</span></li>
+        <li><s>She was siting on the sofa.</s><span>She was sitting on the sofa.</span></li>
+        <li><s>What did you doing at 8 o'clock?</s><span>What were you doing at 8 o'clock?</span></li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h3>Üben auf englisch-hilfen.de</h3>
+      <div class="links">
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/past_progressive_aussagen.htm" target="_blank" rel="noopener">Past Progressive – Aussagesätze</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/past_progressive_verneinung.htm" target="_blank" rel="noopener">Past Progressive – Verneinungen</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/past_progressive_mix.htm" target="_blank" rel="noopener">Sätze und Fragen im Past Progressive</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/past_progressive_mix2.htm" target="_blank" rel="noopener">Sätze und Fragen im Past Progressive – Übung 2</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/simple_past_progressive.htm" target="_blank" rel="noopener">Simple Past oder Past Progressive – Übung 1</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/simple_past_progressive2.htm" target="_blank" rel="noopener">Simple Past oder Past Progressive – Übung 2</a>
+        <a class="gr" href="https://www.englisch-hilfen.de/grammar/past_prog.htm" target="_blank" rel="noopener"><span>Past Progressive<small>Erklärung</small></span></a>
+      </div>
+    </div>
+    <div class="pn"><a href="#past-simple">← Past simple</a><a href="#present-perfect">Present perfect simple →</a></div>
+  </div></div>
+</section>
+
+<!-- ================= PRESENT PERFECT SIMPLE ================= -->
+<section class="view" data-view="present-perfect" style="--c:var(--pf)" hidden>
+  <div class="head band"><div class="col">
+    <p class="fam"><span class="dot"></span>Gegenwart · verbindet die Vergangenheit mit jetzt</p>
+    <h2>Present perfect simple</h2>
+    <p class="rule">Etwas ist passiert – wann genau, ist unwichtig. Wichtig ist das Ergebnis jetzt.</p>
+    <span class="formula">have / has + 3. Form</span>
+    <svg class="tl" data-tl="pf" role="img" aria-label="Zeitstrahl: Ereignis irgendwann in der Vergangenheit, Ergebnis zählt jetzt"></svg>
+    <p class="ex">I <b>have lost</b> my key.<i>Ich habe meinen Schlüssel verloren – und habe ihn jetzt nicht.</i></p>
+  </div></div>
+  <div class="band body"><div class="col">
+    <div class="sec">
+      <h3>Wann benutzt man es?</h3>
+      <ul>
+        <li>Der Zeitpunkt ist unwichtig oder unbekannt, das Ergebnis zählt jetzt.<span class="eg">I <b>have lost</b> my key.</span></li>
+        <li>Erfahrungen bis jetzt (ever / never).<span class="eg"><b>Have</b> you ever <b>been</b> to New York? – No, I'<b>ve</b> never <b>been</b> there.</span></li>
+        <li>Etwas ist gerade eben passiert (just).<span class="eg">The bus <b>has</b> just <b>left</b>.</span></li>
+        <li>Wie viel oder wie oft bis jetzt.<span class="eg">She <b>has written</b> three job applications this week.</span></li>
+        <li>Ein Zustand hat früher begonnen und dauert bis jetzt.<span class="eg">I <b>have known</b> her since 2019.</span></li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h3>So bildest du es</h3>
+      <table class="form"><tbody>
+        <tr><th aria-label="bejaht">+</th><td>I/you/we/they <b>have worked</b> ('ve).<br>he/she/it <b>has worked</b> ('s).</td></tr>
+        <tr><th aria-label="verneint">−</th><td>I <b>haven't worked</b>. She <b>hasn't worked</b>.</td></tr>
+        <tr><th aria-label="Frage">?</th><td><b>Have</b> you <b>worked</b>? <b>Has</b> she <b>finished</b>?<br><span class="mut">Kurzantwort: Yes, I have. / No, she hasn't.</span></td></tr>
+      </tbody></table>
+      <p style="margin-top:12px">3. Form: regelmäßig mit -ed (worked, studied, stopped), unregelmäßig auswendig (go – went – <b>gone</b>, write – wrote – <b>written</b>, be – was/were – <b>been</b>) → <a href="#verbs"><b>Irregular verbs üben</b></a></p>
+    </div>
+    <div class="sec">
+      <h3>Signalwörter</h3>
+      <div class="chips"><span>ever</span><span>never</span><span>just</span><span>already</span><span>yet</span><span>so far</span><span>up to now</span><span>recently</span><span>lately</span><span>since</span><span>for</span><span>this week / today (noch nicht vorbei)</span></div>
+      <div class="box"><b>Wo stehen just, already und yet?</b><b>just, already, ever, never</b> stehen zwischen have/has und der 3. Form: I <b>have already finished</b>.<br><b>yet</b> steht am Satzende, nur in Fragen und Verneinungen: <b>Have</b> you <b>finished</b> yet? I <b>haven't finished</b> yet.</div>
+    </div>
+    <div class="sec">
+      <h3>since, for, been und gone</h3>
+      <dl class="rules">
+        <dt>since</dt><dd>+ Zeitpunkt: since Monday, since 2020, since 8 o'clock, since I was ten</dd>
+        <dt>for</dt><dd>+ Zeitraum: for two days, for three years, for a long time</dd>
+        <dt>has been to</dt><dd>She has been to London. = Sie war schon einmal dort und ist wieder zurück.</dd>
+        <dt>has gone to</dt><dd>She has gone to London. = Sie ist hingefahren und ist jetzt dort oder unterwegs.</dd>
+      </dl>
+    </div>
+    <div class="sec">
+      <h3>Present perfect oder past simple?</h3>
+      <div class="cmp">
+        <div style="--c:var(--pf)">
+          <h4><span class="dot"></span>Present perfect</h4>
+          <span class="eg">I <b>have lost</b> my key.</span>
+          <span class="eg"><b>Have</b> you ever <b>been</b> to New York?</span>
+          <p class="mut" style="margin:8px 0 0">Kein Zeitpunkt genannt – das Ergebnis oder die Erfahrung zählt jetzt.</p>
+        </div>
+        <div style="--c:var(--ps)">
+          <h4><span class="dot"></span>Past simple</h4>
+          <span class="eg">I <b>lost</b> my key yesterday.</span>
+          <span class="eg">When <b>did</b> you <b>arrive</b>?</span>
+          <p class="mut" style="margin:8px 0 0">yesterday, last …, … ago, in 2020 und Fragen mit When? → immer past simple.</p>
+        </div>
+      </div>
+    </div>
+    <div class="sec">
+      <h3>Typische Fehler</h3>
+      <ul class="err">
+        <li><s>I have seen him yesterday.</s><span>I saw him yesterday.</span></li>
+        <li><s>I live here since 2020.</s><span>I have lived here since 2020.</span></li>
+        <li><s>She has went home.</s><span>She has gone home.</span></li>
+        <li><s>When have you arrived?</s><span>When did you arrive?</span></li>
+        <li><s>He have finished.</s><span>He has finished.</span></li>
+        <li><s>I have yet finished.</s><span>I haven't finished yet.</span></li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h3>Üben auf englisch-hilfen.de</h3>
+      <div class="links">
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/present_perfect_aussagen.htm" target="_blank" rel="noopener">Present Perfect – Aussagesätze</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/present_perfect_verneinung.htm" target="_blank" rel="noopener">Present Perfect – Verneinungen</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/present_perfect_mix.htm" target="_blank" rel="noopener">Sätze und Fragen im Present Perfect</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/present_perfect_mix2.htm" target="_blank" rel="noopener">Sätze und Fragen im Present Perfect – Übung 2</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/present_perfect_already_yet.htm" target="_blank" rel="noopener">Present Perfect mit already und yet</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/simple_past_present_perfect.htm" target="_blank" rel="noopener">Simple Past oder Present Perfect – Übung 1</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/simple_past_present_perfect2.htm" target="_blank" rel="noopener">Simple Past oder Present Perfect – Übung 2</a>
+        <a href="https://www.englisch-hilfen.de/complex_tests/present_perfect1/index.php" target="_blank" rel="noopener">Present Perfect – großer Test</a>
+        <a class="gr" href="https://www.englisch-hilfen.de/grammar/pres_perf.htm" target="_blank" rel="noopener"><span>Present Perfect<small>Erklärung</small></span></a>
+      </div>
+    </div>
+    <div class="pn"><a href="#past-progressive">← Past progressive</a><a href="#present-perfect-progressive">Present perfect progressive →</a></div>
+  </div></div>
+</section>
+
+<!-- ================= PRESENT PERFECT PROGRESSIVE ================= -->
+<section class="view" data-view="present-perfect-progressive" style="--c:var(--pfp)" hidden>
+  <div class="head band"><div class="col">
+    <p class="fam"><span class="dot"></span>Gegenwart · verbindet die Vergangenheit mit jetzt</p>
+    <h2>Present perfect progressive</h2>
+    <p class="rule">Eine Tätigkeit hat früher begonnen und dauert bis jetzt – wichtig ist, wie lange.</p>
+    <span class="formula">have / has + been + Verb-ing</span>
+    <svg class="tl" data-tl="pfp" role="img" aria-label="Zeitstrahl: Tätigkeit dauert von früher bis jetzt"></svg>
+    <p class="ex">I <b>have been waiting</b> for an hour.<i>Ich warte schon seit einer Stunde.</i></p>
+  </div></div>
+  <div class="band body"><div class="col">
+    <div class="sec">
+      <h3>Wann benutzt man es?</h3>
+      <ul>
+        <li>Eine Tätigkeit hat früher begonnen und dauert bis jetzt an – die Dauer ist wichtig.<span class="eg">I <b>have been waiting</b> for the bus for 20 minutes.</span></li>
+        <li>Eine Tätigkeit hat gerade aufgehört, und man sieht noch die Folgen.<span class="eg">You're all wet! – Yes, I'<b>ve been running</b> in the rain.</span><span class="eg">Her eyes are red. She <b>has been crying</b>.</span></li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h3>So bildest du es</h3>
+      <table class="form"><tbody>
+        <tr><th aria-label="bejaht">+</th><td>I/you/we/they <b>have been working</b>.<br>he/she/it <b>has been working</b>.</td></tr>
+        <tr><th aria-label="verneint">−</th><td>I <b>haven't been working</b>. He <b>hasn't been working</b>.</td></tr>
+        <tr><th aria-label="Frage">?</th><td>How long <b>have</b> you <b>been working</b>? <b>Has</b> it <b>been raining</b>?<br><span class="mut">Kurzantwort: Yes, it has. / No, it hasn't.</span></td></tr>
+      </tbody></table>
+    </div>
+    <div class="sec">
+      <h3>Signalwörter</h3>
+      <div class="chips"><span>for</span><span>since</span><span>how long</span><span>all day</span><span>all morning</span><span>the whole day</span></div>
+      <p class="mut" style="margin-top:12px">since + Zeitpunkt (since 9 o'clock) · for + Zeitraum (for two hours)</p>
+    </div>
+    <div class="sec">
+      <h3>Simple oder progressive?</h3>
+      <div class="cmp">
+        <div style="--c:var(--pf)">
+          <h4><span class="dot"></span>Simple: Ergebnis – was ist fertig, wie viel?</h4>
+          <span class="eg">I <b>have written</b> three emails.</span>
+          <span class="eg">How many pages <b>have</b> you <b>read</b>?</span>
+          <span class="eg">I <b>have painted</b> my room.<i>Fertig!</i></span>
+        </div>
+        <div style="--c:var(--pfp)">
+          <h4><span class="dot"></span>Progressive: Dauer – wie lange schon?</h4>
+          <span class="eg">I <b>have been writing</b> emails all morning.</span>
+          <span class="eg">How long <b>have</b> you <b>been reading</b>?</span>
+          <span class="eg">I <b>have been painting</b> my room.<i>Ich war damit beschäftigt – vielleicht noch nicht fertig.</i></span>
+        </div>
+      </div>
+      <div class="box"><b>Zustandsverben nur im simple</b>know, like, love, hate, want, need, believe, understand, belong, own → I <b>have known</b> him for years. (nicht: I have been knowing)</div>
+    </div>
+    <div class="sec">
+      <h3>Typische Fehler</h3>
+      <ul class="err">
+        <li><s>I am waiting here for an hour.</s><span>I have been waiting here for an hour.</span></li>
+        <li><s>How long are you learning English?</s><span>How long have you been learning English?</span></li>
+        <li><s>I have been knowing her for years.</s><span>I have known her for years.</span></li>
+        <li><s>She has been work all day.</s><span>She has been working all day.</span></li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h3>Üben auf englisch-hilfen.de</h3>
+      <div class="links">
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/present_perfect_progressive_aussagen.htm" target="_blank" rel="noopener">Present Perfect Progressive – Aussagen</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/present_perfect_progressive_verneinung.htm" target="_blank" rel="noopener">Present Perfect Progressive – Verneinungen</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/present_perfect_progressive_mix.htm" target="_blank" rel="noopener">Sätze und Fragen – Übung 1</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/present_perfect_progressive_mix2.htm" target="_blank" rel="noopener">Sätze und Fragen – Übung 2</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/present_perfect_oder_progressive.htm" target="_blank" rel="noopener">Present Perfect oder Present Perfect Progressive</a>
+        <a class="gr" href="https://www.englisch-hilfen.de/grammar/pres_perf_pro.htm" target="_blank" rel="noopener"><span>Present Perfect Progressive<small>Erklärung</small></span></a>
+      </div>
+    </div>
+    <div class="pn"><a href="#present-perfect">← Present perfect simple</a><a href="#past-perfect">Past perfect →</a></div>
+  </div></div>
+</section>
+
+<!-- ================= PAST PERFECT ================= -->
+<section class="view" data-view="past-perfect" style="--c:var(--pa)" hidden>
+  <div class="head band"><div class="col">
+    <p class="fam"><span class="dot"></span>Vorvergangenheit</p>
+    <h2>Past perfect</h2>
+    <p class="rule">Etwas war schon passiert, bevor etwas anderes in der Vergangenheit passierte.</p>
+    <span class="formula">had + 3. Form</span>
+    <svg class="tl" data-tl="pa" role="img" aria-label="Zeitstrahl: zuerst past perfect, danach past simple"></svg>
+    <p class="ex">When we <b>arrived</b>, the film <b>had</b> already <b>started</b>.<i>Als wir ankamen, hatte der Film schon begonnen.</i></p>
+  </div></div>
+  <div class="band body"><div class="col">
+    <div class="sec">
+      <h3>Wann benutzt man es?</h3>
+      <p>Das <b>frühere</b> Ereignis steht im past perfect, das <b>spätere</b> im past simple.</p>
+      <ul>
+        <li>After she <b>had finished</b> her homework, she <b>went</b> out.</li>
+        <li>I <b>had</b> never <b>seen</b> the sea before I <b>went</b> to Italy.</li>
+        <li>He <b>was</b> tired because he <b>hadn't slept</b> well.</li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h3>So bildest du es</h3>
+      <table class="form"><tbody>
+        <tr><th aria-label="bejaht">+</th><td>I/you/he/she/it/we/they <b>had worked</b>. <span class="mut">Kurzform: I'd worked.</span><br><span class="mut">gleiche Form für alle Personen</span></td></tr>
+        <tr><th aria-label="verneint">−</th><td>She <b>hadn't seen</b> the film.</td></tr>
+        <tr><th aria-label="Frage">?</th><td><b>Had</b> you <b>eaten</b> before you left?<br><span class="mut">Kurzantwort: Yes, I had. / No, I hadn't.</span></td></tr>
+      </tbody></table>
+    </div>
+    <div class="sec">
+      <h3>Signalwörter</h3>
+      <div class="chips"><span>already</span><span>just</span><span>never … before</span><span>after</span><span>before</span><span>when</span><span>by the time</span><span>as soon as</span></div>
+    </div>
+    <div class="sec">
+      <h3>Gut zu wissen</h3>
+      <ul>
+        <li>Erzählst du die Handlungen einfach der Reihe nach, reicht das past simple: She <b>finished</b> her homework and then she <b>went</b> out.</li>
+        <li>'d kann had oder would sein: I'd <b>seen</b> = I had seen · I'd <b>see</b> = I would see.</li>
+        <li>In der <a href="#reported-speech"><b>Reported speech</b></a> wird aus past simple und present perfect das past perfect.</li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h3>Typische Fehler</h3>
+      <ul class="err">
+        <li><s>When I arrived, the train already left.</s><span>When I arrived, the train had already left.</span></li>
+        <li><s>After he has eaten, he went to bed.</s><span>After he had eaten, he went to bed.</span></li>
+        <li><s>She had went home.</s><span>She had gone home.</span></li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h3>Üben auf englisch-hilfen.de</h3>
+      <div class="links">
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/past_perfect.htm" target="_blank" rel="noopener">Past Perfect – Aussagesätze</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/past_perfect_verneinung.htm" target="_blank" rel="noopener">Past Perfect – Verneinungen</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/past_perfect_fragen.htm" target="_blank" rel="noopener">Fragen im Past Perfect</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/past_perfect_mix.htm" target="_blank" rel="noopener">Sätze und Fragen im Past Perfect</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/zeiten/past_perfect_simple_past.htm" target="_blank" rel="noopener">Past Perfect und Simple Past</a>
+        <a class="gr" href="https://www.englisch-hilfen.de/grammar/past_perfect.htm" target="_blank" rel="noopener"><span>Past Perfect<small>Erklärung</small></span></a>
+      </div>
+    </div>
+    <div class="pn"><a href="#present-perfect-progressive">← Present perfect progressive</a><a href="#reported-speech">Reported speech →</a></div>
+  </div></div>
+</section>
+
+<!-- ================= REPORTED SPEECH ================= -->
+<section class="view" data-view="reported-speech" style="--c:var(--rs)" hidden>
+  <div class="head band"><div class="col">
+    <p class="fam"><span class="dot"></span>Indirekte Rede</p>
+    <h2>Reported speech</h2>
+    <p class="rule">Du gibst wieder, was jemand gesagt, gefragt oder verlangt hat.</p>
+    <span class="formula">said … → Zeit einen Schritt zurück</span>
+    <p class="ex" style="margin-top:16px">Grandma: “I <b>will</b> have a cup of tea.”<i>→ My grandma said that she <b>would</b> have a cup of tea.</i></p>
+  </div></div>
+  <div class="band body"><div class="col">
+    <div class="sec">
+      <h3>Immer diese 5 Schritte</h3>
+      <ol class="steps">
+        <li>Satzart: statement, question oder order?</li>
+        <li>Einleitungsverb in Gegenwart oder Vergangenheit?</li>
+        <li>Pronomen anpassen (I → he/she)</li>
+        <li>Zeit einen Schritt zurück (backshift)</li>
+        <li>Zeit- und Ortsangaben anpassen</li>
+      </ol>
+    </div>
+    <div class="sec">
+      <h3>Einleitungsverb in der Gegenwart: Zeit bleibt gleich</h3>
+      <p>says, tells, explains … → nur die Pronomen ändern sich.</p>
+      <span class="eg">Peter says, “The train is late.”<i>→ Peter says (that) the train <b>is</b> late.</i></span>
+      <span class="eg">Peter says, “I have never been to New York.”<i>→ Peter says (that) <b>he has</b> never been to New York.</i></span>
+    </div>
+    <div class="sec">
+      <h3>Einleitungsverb in der Vergangenheit: backshift</h3>
+      <p>said, told, explained, asked … → die Zeit geht einen Schritt zurück:</p>
+      <div class="shift">
+        <div><span class="f">simple present</span><span class="ar">→</span><span class="t">simple past</span><span class="x">“I like New York.” → She said (that) she <b>liked</b> New York.</span></div>
+        <div><span class="f">present progressive</span><span class="ar">→</span><span class="t">past progressive</span><span class="x">“I am working.” → He said (that) he <b>was working</b>.</span></div>
+        <div><span class="f">simple past</span><span class="ar">→</span><span class="t">past perfect</span><span class="x">“I saw the Statue of Liberty.” → She said (that) she <b>had seen</b> the Statue of Liberty.</span></div>
+        <div><span class="f">present perfect</span><span class="ar">→</span><span class="t">past perfect</span><span class="x">“I have finished.” → He said (that) he <b>had finished</b>.</span></div>
+        <div><span class="f">past progressive</span><span class="ar">→</span><span class="t">past perfect progressive</span><span class="x">“I was sleeping.” → She said (that) she <b>had been sleeping</b>.</span></div>
+        <div><span class="f">present perfect progressive</span><span class="ar">→</span><span class="t">past perfect progressive</span><span class="x">“I have been waiting.” → He said (that) he <b>had been waiting</b>.</span></div>
+        <div><span class="f">past perfect</span><span class="ar">=</span><span class="t">past perfect (bleibt)</span><span class="x">“I had already eaten.” → She said (that) she <b>had</b> already <b>eaten</b>.</span></div>
+        <div><span class="f">will</span><span class="ar">→</span><span class="t">would</span><span class="x">“I will have a cup of tea.” → My grandma said (that) she <b>would have</b> a cup of tea.</span></div>
+        <div><span class="f">am/is/are going to</span><span class="ar">→</span><span class="t">was/were going to</span><span class="x">“I am going to invite her.” → He said (that) he <b>was going to</b> invite her.</span></div>
+        <div><span class="f">can / may / must</span><span class="ar">→</span><span class="t">could / might / had to</span><span class="x">“I can swim.” → She said (that) she <b>could</b> swim. (must darf auch bleiben)</span></div>
+      </div>
+      <p class="mut" style="margin-top:10px">would, could, should und might bleiben gleich.</p>
+      <div class="box"><b>Ausnahme: Tatsachen, die immer stimmen</b>She explained, “Vienna is the capital of Austria.” → She explained (that) Vienna <b>is</b> the capital of Austria. <span class="mut">Mit backshift (was) ist es aber auch richtig.</span></div>
+    </div>
+    <div class="sec">
+      <h3>Pronomen, say und tell</h3>
+      <p>I → he/she · we → they · my → his/her · our → their · me → him/her · you → I/me/he/she (je nach Situation)</p>
+      <span class="eg">Tom said, “I love my job.”<i>→ Tom said (that) <b>he</b> loved <b>his</b> job.</i></span>
+      <div class="box"><b>say oder tell?</b><b>say</b> (that) … → She said (that) she was tired.<br><b>tell</b> + Person (that) … → She told <b>me</b> (that) she was tired.<br><span class="mut">tell braucht immer eine Person. Das Wort that kann man weglassen.</span></div>
+    </div>
+    <div class="sec">
+      <h3>Zeit- und Ortsangaben</h3>
+      <div class="tw">
+        <table class="tt">
+          <thead><tr><th>direkte Rede</th><th>reported speech</th></tr></thead>
+          <tbody>
+            <tr><td>now</td><td><b>then</b></td></tr>
+            <tr><td>today</td><td><b>that day</b></td></tr>
+            <tr><td>tonight</td><td><b>that night</b></td></tr>
+            <tr><td>yesterday</td><td><b>the day before</b> / the previous day</td></tr>
+            <tr><td>tomorrow</td><td><b>the next day</b> / the following day</td></tr>
+            <tr><td>last week</td><td><b>the week before</b> / the previous week</td></tr>
+            <tr><td>next week</td><td><b>the following week</b> / the week after</td></tr>
+            <tr><td>two days ago</td><td><b>two days before</b></td></tr>
+            <tr><td>here</td><td><b>there</b></td></tr>
+            <tr><td>this / these</td><td><b>that / those</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <span class="eg" style="margin-top:12px">Peter said, “I worked in the garden yesterday.”<i>→ Peter said (that) he <b>had worked</b> in the garden <b>the day before</b>.</i></span>
+    </div>
+    <div class="sec">
+      <h3>Questions</h3>
+      <p>Einleitung: <b>asked</b>, <b>wanted to know</b>, <b>wondered</b>. Backshift wie bei statements.</p>
+      <ul>
+        <li>Wortstellung wie im Aussagesatz: Subjekt vor Verb.</li>
+        <li>do / does / did fallen weg.</li>
+        <li>Kein Fragezeichen am Ende.</li>
+      </ul>
+      <h4>Ja/Nein-Fragen → if oder whether (= ob)</h4>
+      <span class="eg">“Do you like your job?”<i>→ She asked me <b>if</b> I <b>liked</b> my job.</i></span>
+      <span class="eg">“Are you coming?”<i>→ He asked <b>whether</b> I <b>was coming</b>.</i></span>
+      <span class="eg">“Have you ever been to New York?”<i>→ She asked me <b>if</b> I <b>had</b> ever <b>been</b> to New York.</i></span>
+      <h4>Fragen mit Fragewort → das Fragewort bleibt</h4>
+      <span class="eg">“Where do you live?”<i>→ He asked me <b>where</b> I <b>lived</b>.</i></span>
+      <span class="eg">“What are you doing?”<i>→ She asked me <b>what</b> I <b>was doing</b>.</i></span>
+      <span class="eg">“When did the film start?”<i>→ He wanted to know <b>when</b> the film <b>had started</b>.</i></span>
+      <span class="eg">“When will you be home?”<i>→ Mum asked <b>when</b> I <b>would be</b> home.</i></span>
+    </div>
+    <div class="sec">
+      <h3>Orders</h3>
+      <p>Einleitung: <b>tell</b> (auffordern), <b>ask</b> (bitten), <b>order</b> (befehlen).<br><b>tell / ask / order + Person + to + Grundform</b> · verneint: <b>not to</b> + Grundform.<br><span class="mut">Die Zeit wird nicht verschoben, please fällt weg.</span></p>
+      <span class="eg">“Close the door!”<i>→ The teacher told us <b>to close</b> the door.</i></span>
+      <span class="eg">“Please help me.”<i>→ She asked me <b>to help</b> her.</i></span>
+      <span class="eg">“Don't be late!”<i>→ Mum told me <b>not to be</b> late.</i></span>
+      <span class="eg">“Don't touch it!”<i>→ He ordered them <b>not to touch</b> it.</i></span>
+    </div>
+    <div class="sec">
+      <h3>Typische Fehler</h3>
+      <ul class="err">
+        <li><s>He asked me where did I live.</s><span>He asked me where I lived.</span></li>
+        <li><s>She asked me if I am tired.</s><span>She asked me if I was tired.</span></li>
+        <li><s>He asked me do I like pizza.</s><span>He asked me if I liked pizza.</span></li>
+        <li><s>She told me don't be late.</s><span>She told me not to be late.</span></li>
+        <li><s>He told me that I close the window.</s><span>He told me to close the window.</span></li>
+        <li><s>She said me that she was hungry.</s><span>She told me that she was hungry.</span></li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h3>Üben auf englisch-hilfen.de</h3>
+      <div class="links">
+        <a href="https://www.englisch-hilfen.de/uebungen/indirekte_rede/aussagen.htm" target="_blank" rel="noopener">Statements – einfache Aussagesätze</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/indirekte_rede/aussagen2.htm" target="_blank" rel="noopener">Statements mit Zeitangaben</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/indirekte_rede/fragen.htm" target="_blank" rel="noopener">Questions – einfache Fragen</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/indirekte_rede/fragen2.htm" target="_blank" rel="noopener">Questions, auch mit Zeitangaben</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/indirekte_rede/aufforderungen.htm" target="_blank" rel="noopener">Orders – bejaht</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/indirekte_rede/aufforderungen_verneint.htm" target="_blank" rel="noopener">Orders – verneint</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/indirekte_rede/zeiten_aenderung.htm" target="_blank" rel="noopener">Änderung der Zeiten (backshift)</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/indirekte_rede/zeitangaben_aenderung.htm" target="_blank" rel="noopener">Änderung der Zeitangaben</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/indirekte_rede/pronomen.htm" target="_blank" rel="noopener">Pronomen in der Reported Speech</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/indirekte_rede/saetze.htm" target="_blank" rel="noopener">Reported Speech in verschiedenen Zeiten</a>
+        <a class="gr" href="https://www.englisch-hilfen.de/grammar/reported.htm" target="_blank" rel="noopener"><span>Reported Speech<small>Erklärung</small></span></a>
+      </div>
+    </div>
+    <div class="pn"><a href="#past-perfect">← Past perfect</a><a href="#vocab">Vokabeln →</a></div>
+  </div></div>
+</section>
+
+<!-- ================= VOKABELN ================= -->
+<section class="view" data-view="vocab" style="--c:var(--vo)" hidden>
+  <div class="head band"><div class="col">
+      <p class="fam"><span class="dot"></span>Lernen</p>
+      <h2>Vokabeln</h2>
+      <p class="rule">Unit 3 „New York“ und Unit 4 „A working life“</p>
+      <div class="ctrl">
+        <div class="seg" id="vUnit" role="group" aria-label="Unit wählen"><button data-u="3" aria-pressed="false">Unit 3</button><button data-u="4" aria-pressed="false">Unit 4</button><button data-u="all" aria-pressed="true">Beide</button></div>
+        <div class="seg" id="vDir" role="group" aria-label="Richtung wählen"><button data-d="en" aria-pressed="true">Englisch → Deutsch</button><button data-d="de" aria-pressed="false">Deutsch → Englisch</button></div>
+      </div>
+      <div class="trainer" id="vTrainer">
+        <div class="play">
+          <div class="stat"><span class="l"></span><span class="r"></span></div>
+          <div class="prog"><i></i></div>
+          <button class="card" type="button"><span class="q"></span><span class="h"></span><span class="a" hidden></span></button>
+          <div class="acts"><button class="fl" type="button">Aufdecken</button><button class="no" type="button" hidden>✗ Nicht gewusst</button><button class="yes" type="button" hidden>✓ Gewusst</button></div>
+        </div>
+        <div class="fin" hidden><div class="big">Geschafft!</div><p class="res"></p><div class="acts"><button class="am" type="button">Nur die schweren üben</button><button class="aa sec2" type="button">Alle nochmal</button></div><ul class="missed"></ul></div>
+      </div>
+  </div></div>
+  <div class="band body"><div class="col">
+    <div class="sec">
+      <h3>Alle Vokabeln</h3>
+      <div class="wl" id="vList"></div>
+    </div>
+    <div class="pn"><a href="#reported-speech">← Reported speech</a><a href="#verbs">Irregular verbs →</a></div>
+  </div></div>
+</section>
+
+<!-- ================= IRREGULAR VERBS ================= -->
+<section class="view" data-view="verbs" style="--c:var(--iv)" hidden>
+  <div class="head band"><div class="col">
+      <p class="fam"><span class="dot"></span>Lernen</p>
+      <h2>Irregular verbs</h2>
+      <p class="rule">Grundform – Past simple – Past participle</p>
+      <span class="formula">go – went – gone</span>
+      <div class="trainer" id="iTrainer">
+        <div class="play">
+          <div class="stat"><span class="l"></span><span class="r"></span></div>
+          <div class="prog"><i></i></div>
+          <button class="card" type="button"><span class="q"></span><span class="h"></span><span class="a" hidden></span></button>
+          <div class="acts"><button class="fl" type="button">Aufdecken</button><button class="no" type="button" hidden>✗ Falsch</button><button class="yes" type="button" hidden>✓ Richtig</button></div>
+        </div>
+        <div class="fin" hidden><div class="big">Geschafft!</div><p class="res"></p><div class="acts"><button class="am" type="button">Nur die falschen üben</button><button class="aa sec2" type="button">Alle nochmal</button></div><ul class="missed"></ul></div>
+      </div>
+  </div></div>
+  <div class="band body"><div class="col">
+    <div class="sec">
+      <h3>Wofür brauchst du welche Form?</h3>
+      <div class="forms">
+        <div><b>1. Grundform</b><span class="big">go</span><small>Present simple, will, can, to …<br>I <b>go</b> to school.</small></div>
+        <div><b><span class="dot" style="--c:var(--ps)"></span>2. Past simple</b><span class="big">went</span><small>Past simple<br>I <b>went</b> home.</small></div>
+        <div><b><span class="dot" style="--c:var(--pf)"></span><span class="dot" style="--c:var(--pa)"></span>3. Past participle</b><span class="big">gone</span><small>Present perfect, past perfect<br>I have <b>gone</b> · I had <b>gone</b></small></div>
+      </div>
+    </div>
+    <div class="sec">
+      <h3>Alle Verben</h3>
+      <div class="search"><label for="vq" class="mut">Verb suchen</label><input id="vq" type="search" placeholder="z. B. go, went oder gehen" autocomplete="off"><span id="vn" class="mut"></span></div>
+      <div class="tw"><table class="vt"><thead><tr><th>Grundform</th><th>Past simple</th><th>Past participle</th><th>Deutsch</th></tr></thead><tbody id="vb"></tbody></table></div>
+      <p class="mut" style="margin-top:10px">get – got – got ist britisches Englisch; im amerikanischen Englisch heißt die 3. Form gotten.</p>
+    </div>
+    <div class="sec">
+      <h3>Mehr üben auf englisch-hilfen.de</h3>
+      <div class="links">
+        <a href="https://www.englisch-hilfen.de/uebungen/unregelmaessige_verben/einsetzen.htm" target="_blank" rel="noopener">Unregelmäßige Verben – Übung 1</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/unregelmaessige_verben/mix.htm" target="_blank" rel="noopener">Unregelmäßige Verben – Mischübung</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/verben/index.php" target="_blank" rel="noopener">Formen erkennen – Test</a>
+        <a href="https://www.englisch-hilfen.de/uebungen/verben1/index.php" target="_blank" rel="noopener">Unregelmäßige Verben – Test 1</a>
+      </div>
+    </div>
+    <div class="pn"><a href="#vocab">← Vokabeln</a><a href="#start">Zum Start →</a></div>
+  </div></div>
+</section>
+
+</main>
+
+
+<script>
+{
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const load = (k, d) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
+  const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+
+  /* ---------- Tabs über #hash ---------- */
+  const views = [...document.querySelectorAll('.view')];
+  const names = views.map(v => v.dataset.view);
+  const GR = ['past-simple', 'past-progressive', 'present-perfect', 'present-perfect-progressive', 'past-perfect', 'reported-speech'];
+  let lastG = load('eh-last-grammar', 'past-simple');
+  if (!GR.includes(lastG)) lastG = 'past-simple';
+  let current = 'start';
+  function route(){
+    const h = location.hash.slice(1);
+    current = names.includes(h) ? h : 'start';
+    views.forEach(v => { v.hidden = v.dataset.view !== current; });
+    const sec = GR.includes(current) ? 'grammar' : current;
+    if (sec === 'grammar') { lastG = current; save('eh-last-grammar', lastG); }
+    document.getElementById('gramLink').setAttribute('href', '#' + lastG);
+    document.getElementById('gramNav').hidden = sec !== 'grammar';
+    document.querySelectorAll('.main a').forEach(a => a.setAttribute('aria-current', a.dataset.sec === sec ? 'page' : 'false'));
+    document.querySelectorAll('.topics a').forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + current ? 'page' : 'false'));
+  }
+  window.addEventListener('hashchange', () => { route(); window.scrollTo(0, 0); });
+  route();
+
+  /* ---------- Countdown ---------- */
+  const now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const diff = Math.round((new Date(2026, 11, 16) - today) / 864e5);
+  const leftEl = document.getElementById('left');
+  if (diff > 1) leftEl.textContent = 'noch ' + diff + ' Tage';
+  else if (diff === 1) leftEl.textContent = 'morgen';
+  else if (diff === 0) leftEl.textContent = 'heute – viel Erfolg!';
+  else leftEl.textContent = 'vorbei';
+
+  /* ---------- Zeitstrahlen ---------- */
+  const TL = {
+    ps:  [{t:'pt', x:.42, l:'yesterday', p:'up'}],
+    pp:  [{t:'span', a:.16, b:.6, l:'was watching TV'}, {t:'pt', x:.44, l:'phone rang', p:'down', c:'ps'}],
+    pf:  [{t:'arc', a:.36, b:.82, l:'Ergebnis zählt jetzt'}, {t:'pt', x:.36, l:'irgendwann', p:'down'}],
+    pfp: [{t:'span', a:.3, b:.82, l:'for an hour'}],
+    pa:  [{t:'pt', x:.22, l:'1 · had started', p:'up'}, {t:'pt', x:.52, l:'2 · arrived', p:'down', c:'ps'}]
+  };
+  function drawTL(svg){
+    const w = svg.clientWidth; if (!w) return;
+    const k = svg.dataset.tl, y = 84, nx = Math.round(w * .82);
+    const X = f => Math.round(f * w), cl = x => Math.max(62, Math.min(w - 62, x));
+    const main = 'var(--' + k + ')';
+    let s = `<defs><marker id="ah-${k}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:${main}"/></marker></defs>`;
+    s += `<text x="0" y="16" font-size="13" style="fill:var(--mut)">Vergangenheit</text><text x="${w}" y="16" font-size="13" text-anchor="end" style="fill:var(--mut)">Zukunft</text>`;
+    s += `<line x1="4" y1="${y}" x2="${nx}" y2="${y}" stroke="#9ca3af" stroke-width="5" stroke-linecap="round"/>`;
+    s += `<line x1="${nx}" y1="${y}" x2="${w - 4}" y2="${y}" stroke="#9ca3af" stroke-width="4" stroke-dasharray="1 10" stroke-linecap="round"/>`;
+    let lab = '';
+    for (const d of TL[k]) {
+      const c = d.c ? 'var(--' + d.c + ')' : main;
+      if (d.t === 'span') {
+        s += `<line x1="${X(d.a)}" y1="${y}" x2="${X(d.b)}" y2="${y}" stroke-width="14" stroke-linecap="round" style="stroke:${c}"/>`;
+        lab += `<text x="${cl((X(d.a) + X(d.b)) / 2)}" y="${y - 20}" font-size="15" font-weight="700" text-anchor="middle" style="fill:var(--ink)">${d.l}</text>`;
+      }
+      if (d.t === 'arc') {
+        const a = X(d.a), b = X(d.b), m = (a + b) / 2;
+        s += `<path d="M${a} ${y - 13} Q${m} ${y - 80} ${b - 5} ${y - 18}" fill="none" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#ah-${k})" style="stroke:${c}"/>`;
+        lab += `<text x="${cl(m)}" y="${y - 54}" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--ink)">${d.l}</text>`;
+      }
+      if (d.t === 'pt') {
+        s += `<circle cx="${X(d.x)}" cy="${y}" r="10" stroke-width="3" style="fill:${c};stroke:var(--bg)"/>`;
+        lab += `<text x="${cl(X(d.x))}" y="${d.p === 'up' ? y - 22 : y + 36}" font-size="15" font-weight="700" text-anchor="middle" style="fill:var(--ink)">${d.l}</text>`;
+      }
+    }
+    s += `<circle cx="${nx}" cy="${y}" r="11" stroke-width="4" style="fill:var(--bg);stroke:var(--ink)"/>`;
+    s += `<text x="${nx}" y="${y + 38}" font-size="15" font-weight="800" text-anchor="middle" style="fill:var(--ink)">jetzt</text>`;
+    svg.innerHTML = s + lab;
+  }
+  const tlObserver = new ResizeObserver(entries => entries.forEach(e => drawTL(e.target)));
+  document.querySelectorAll('svg.tl').forEach(s => { tlObserver.observe(s); drawTL(s); });
+
+  /* ---------- Lernplan ---------- */
+  const KEY = 'eh-test-plan-v2';
+  let plan = load(KEY, null);
+  if (!plan) {
+    const old = load('eh-test-plan-v1', {});
+    plan = {};
+    if (old.past) { plan['past-simple'] = old.past; plan['past-progressive'] = old.past; }
+    if (old.perfect) { plan['present-perfect'] = old.perfect; plan['present-perfect-progressive'] = old.perfect; }
+    if (old.pastperfect) plan['past-perfect'] = old.pastperfect;
+    if (old.reported) plan['reported-speech'] = old.reported;
+  }
+  const planEl = document.getElementById('plan');
+  function renderPlan(){
+    let ok = 0;
+    const rows = planEl.querySelectorAll('.row');
+    rows.forEach(r => {
+      const v = plan[r.dataset.k];
+      if (v === 'ok') ok++;
+      r.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v ? 'true' : 'false'));
+    });
+    document.getElementById('sum').textContent = ok + ' von ' + rows.length + ' sicher.';
+  }
+  planEl.addEventListener('click', e => {
+    const b = e.target.closest('button[data-v]'); if (!b) return;
+    const k = b.closest('.row').dataset.k;
+    if (plan[k] === b.dataset.v) delete plan[k]; else plan[k] = b.dataset.v;
+    save(KEY, plan); renderPlan();
+  });
+  renderPlan();
+
+  /* ---------- Trainer (Karteikarten) ---------- */
+  function Trainer(root, cfg){
+    const $ = s => root.querySelector(s);
+    const play = $('.play'), fin = $('.fin'), card = $('.card'), q = $('.q'), h = $('.h'), a = $('.a');
+    const fl = $('.fl'), no = $('.no'), yes = $('.yes'), bar = $('.prog i'), sl = $('.stat .l'), sr = $('.stat .r');
+    let deck = [], total = 0, known = 0, first = 0, missed = [], cur = null, open = false;
+    function stats(){
+      bar.style.width = (total ? known / total * 100 : 0) + '%';
+      sl.textContent = known + ' von ' + total + ' geschafft';
+      sr.textContent = missed.length ? missed.length + ' ' + cfg.hardWord : '';
+    }
+    function next(){
+      cur = deck[0] || null; open = false;
+      if (!cur) { end(); return; }
+      const f = cfg.front(cur);
+      q.textContent = f.q; h.textContent = f.h || '';
+      a.hidden = true; a.innerHTML = '';
+      fl.hidden = false; no.hidden = true; yes.hidden = true;
+      stats();
+    }
+    function start(items){
+      deck = shuffle(items.slice()); total = deck.length; known = 0; first = 0; missed = [];
+      play.hidden = false; fin.hidden = true; next();
+    }
+    function reveal(){
+      if (!cur || open) return;
+      open = true; a.innerHTML = cfg.back(cur); a.hidden = false;
+      fl.hidden = true; no.hidden = false; yes.hidden = false;
+    }
+    function grade(ok){
+      if (!cur || !open) return;
+      deck.shift();
+      if (ok) { known++; if (!missed.includes(cur)) first++; }
+      else { if (!missed.includes(cur)) missed.push(cur); deck.splice(Math.min(deck.length, 4), 0, cur); }
+      next();
+    }
+    function end(){
+      stats(); play.hidden = true; fin.hidden = false;
+      $('.res').textContent = first + ' von ' + total + ' ' + cfg.firstWord;
+      $('.am').hidden = !missed.length;
+      $('.missed').innerHTML = missed.map(cfg.line).join('');
+    }
+    card.addEventListener('click', reveal);
+    fl.addEventListener('click', reveal);
+    no.addEventListener('click', () => grade(false));
+    yes.addEventListener('click', () => grade(true));
+    $('.am').addEventListener('click', () => start(missed.slice()));
+    $('.aa').addEventListener('click', () => start(cfg.items()));
+    return { start, reveal, grade, isOpen: () => open };
+  }
+
+  /* ---------- Vokabeln Unit 3 und 4 ---------- */
+  const RAW = [
+    [3,'Danger',[
+      ['to be in trouble','in Schwierigkeiten sein',''],
+      ['to make an emergency landing','eine Notlandung machen',''],
+      ['to become desperate','verzweifeln, verzweifelt werden',''],
+      ['to collide with something','mit etwas zusammenstoßen',''],
+      ['to evacuate','evakuieren, räumen',''],
+      ['to blow up','etwas in die Luft jagen; explodieren',''],
+      ['to rescue','retten','']
+    ]],
+    [3,'More words and phrases',[
+      ['arrival','Ankunft','It all started with the arrival of the Dutch in 1609.'],
+      ['cuisine','Küche; Kulinarik','This restaurant is famous for its spicy cuisine.'],
+      ['immigrant','Einwanderer/Einwanderin','Millions of immigrants came to America in the 19th century.'],
+      ['nearby','in der Nähe','We were very hungry. Luckily we found a restaurant nearby.'],
+      ['origin','Herkunft, Ursprung','She is of French origin. She was born in Paris.'],
+      ['to rename','umbenennen','The British renamed the city New York in 1664.'],
+      ['announcement','Durchsage; Ankündigung','I heard the announcement on the speakers saying that the store was closing soon.'],
+      ['flock of birds','Vogelschwarm','A flock of birds flew over our heads.'],
+      ['to glide down','hinuntergleiten','We watched the skiers glide down the slope.'],
+      ['to hit','treffen; aufprallen','The plane hit a flock of Canada geese.'],
+      ['on duty','im Dienst','Patrick Harten was an air controller on duty that day.'],
+      ['to receive','bekommen, erhalten','Some of them received treatment for minor injuries.'],
+      ['rescue boat','Rettungsboot','There weren’t enough rescue boats to save all the people on the ship.'],
+      ['runway','Landebahn','The airplane landed safely on the runway.'],
+      ['takeoff','Abflug, Flugstart','Please remain seated during takeoff.'],
+      ['treatment','Behandlung','There are many treatments available at the hotel spa.'],
+      ['wing','Flügel','The bird spread its wings and flew away.'],
+      ['to damage','beschädigen','The engines were damaged by a flock of birds.'],
+      ['condition','Bedingung; Zustand','The plane couldn’t take off because of the bad weather conditions.'],
+      ['to explode','explodieren','The firework exploded in his hand.'],
+      ['bravery','Mut','She received an award for her bravery.'],
+      ['to reward sb.','jdn. belohnen; prämieren','The firefighters were rewarded for their bravery.'],
+      ['to charge','berechnen, verlangen','The museum charges visitors €20.'],
+      ['cost','Preis','There’s no cost to visit the Statue of Liberty.'],
+      ['to ship','verschiffen, verladen','The Statue of Liberty was shipped to the US.'],
+      ['tour guide','Reiseleiter/Reiseleiterin','The tour guide showed the tourists the most famous sights of the city.'],
+      ['disadvantage','Nachteil','There are advantages and disadvantages of living on the coast.'],
+      ['railway line','Zugstrecke','The High Line walk used to be a railway line.'],
+      ['crowd-funding','Gruppenfinanzierung','They raised the money for the film through crowd-funding.'],
+      ['to add up','hier: summieren','The costs add up fast when planning a vacation.'],
+      ['bank account','Bankkonto','Last week, I opened my own bank account and put all my money in it.'],
+      ['bank transfer','Banküberweisung','She paid for her online shopping with a bank transfer.'],
+      ['interest','Zinsen','My money is in an account that pays me interest.']
+    ]],
+    [4,'Professions',[
+      ['doctor','Arzt/Ärztin',''],
+      ['nurse','Krankenpfleger/Krankenpflegerin',''],
+      ['dentist','Zahnarzt/Zahnärztin',''],
+      ['mechanic','Mechaniker/Mechanikerin',''],
+      ['electrician','Elektriker/Elektrikerin',''],
+      ['farmer','Bauer/Bäuerin, Landwirt/Landwirtin',''],
+      ['factory worker','Fabrikarbeiter/Fabrikarbeiterin',''],
+      ['architect','Architekt/Architektin',''],
+      ['software engineer','Softwareentwickler/Softwareentwicklerin',''],
+      ['game designer','Spieleentwickler/Spieleentwicklerin',''],
+      ['accountant','Buchhalter/Buchhalterin',''],
+      ['bank clerk','Bankangestellter/Bankangestellte',''],
+      ['lawyer','Rechtsanwalt/Rechtsanwältin',''],
+      ['personal assistant','persönlicher Assistent/persönliche Assistentin',''],
+      ['shop assistant','Verkäufer/Verkäuferin',''],
+      ['cook','Koch/Köchin',''],
+      ['waiter/waitress','Kellner/Kellnerin',''],
+      ['receptionist','Rezeptionist/Rezeptionistin',''],
+      ['flight attendant','Flugbegleiter/Flugbegleiterin',''],
+      ['tour guide','Reiseleiter/Reiseleiterin',''],
+      ['bus driver','Busfahrer/Busfahrerin',''],
+      ['teacher','Lehrer/Lehrerin','']
+    ]],
+    [4,'More words and phrases',[
+      ['(job) application','Bewerbung','She filled out the job application carefully before sending it.'],
+      ['career advisor','Berufsberater/Berufsberaterin','The career advisor helped him choose the right job.'],
+      ['to (not) mind','(nichts) dagegen haben','Alisha doesn’t mind doing a boring job.'],
+      ['working hours','Arbeitszeit','Most people enjoy shorter working hours and more leisure time.'],
+      ['workplace','Arbeitsplatz','I want my workplace to be quiet and well-organised.'],
+      ['to be keen on','von etw. begeistert sein','I was very tired, so I wasn’t keen on going to the party.'],
+      ['to be responsible for','für etw. verantwortlich sein','The architect is responsible for designing the project.'],
+      ['client','Kunde/Kundin','I often have to travel to meet with clients.'],
+      ['company','Unternehmen, Firma','He works for an IT company in London.'],
+      ['deadline','Frist, Abgabetermin','We had to hurry to meet the deadline.'],
+      ['to develop','entwickeln','The company develops new software programmes.'],
+      ['to earn','verdienen','I need to earn a lot of money if I want to travel to Australia.'],
+      ['pros and cons','Vor- und Nachteile','Each technology has its pros and cons.'],
+      ['satisfaction','Genugtuung; Zufriedenheit','I love my job. It gives me a lot of satisfaction.'],
+      ['to think up','ausdenken, erfinden','Can’t you think up a better excuse than that?'],
+      ['salary','Gehalt','She earns a good salary.'],
+      ['casual','leger, lässig','Don’t be too casual during an interview for a new job.'],
+      ['employer','Arbeitgeber/Arbeitgeberin','My new employer is a big computer company.'],
+      ['to get a good night’s sleep','gut ausschlafen','Make sure you get a good night’s sleep before the job interview.'],
+      ['to greet','(be-)grüßen','When we greet people, we say hi or hello.'],
+      ['job interview','Vorstellungsgespräch','She has a job interview for the manager’s position.'],
+      ['to memorise','sich einprägen','Practise your answers for the interview, but don’t memorise them.'],
+      ['to apply for','sich bewerben','I want to apply for a summer job that I saw in the newspaper.'],
+      ['to attend','an etw. teilnehmen; besuchen','How many people attended the baseball game?'],
+      ['pleasure','Vergnügen, Freude','I love children. It’s a pleasure for me to look after young kids.'],
+      ['post','hier: Arbeitsstelle','I saw a new post advertised in the newspaper. It’s for a babysitter.'],
+      ['job advertisement','Stellenausschreibung','He found the job advertisement in the local newspaper.'],
+      ['annoyed','gereizt, verärgert','Kate was pretty annoyed because I couldn’t help out with the clear-up.'],
+      ['dizzy','schwindlig, benommen','After the accident, he felt quite dizzy.'],
+      ['to forgive','vergeben','I think she’s forgiven me for my mistake.'],
+      ['score','Spielstand','The final score was 2–0.']
+    ]]
+  ];
+  const VOC = [];
+  RAW.forEach(([u, g, list]) => list.forEach(([en, de, ex]) => VOC.push({u, g, en, de, ex})));
+
+  function renderVList(){
+    document.getElementById('vList').innerHTML = RAW.filter(([u]) => vs.u === 'all' || String(u) === vs.u).map(([u, g, list]) =>
+      `<h4>Unit ${u} · ${esc(g)} <span class="mut">${list.length}</span></h4>` + list.map(([en, de, ex]) => `<div class="w"><b>${esc(en)}</b><span>${esc(de)}</span>${ex ? `<i>${esc(ex)}</i>` : ''}</div>`).join('')
+    ).join('');
+  }
+
+  const vs = load('eh-vocab-v1', {u: 'all', d: 'en'});
+  if (!['3', '4', 'all'].includes(vs.u)) vs.u = 'all';
+  if (!['en', 'de'].includes(vs.d)) vs.d = 'en';
+  const vItems = () => VOC.filter(v => vs.u === 'all' || String(v.u) === vs.u);
+  const vT = Trainer(document.getElementById('vTrainer'), {
+    items: vItems,
+    front: v => ({q: vs.d === 'en' ? v.en : v.de, h: 'Unit ' + v.u + ' · ' + v.g}),
+    back: v => `<span>${esc(vs.d === 'en' ? v.de : v.en)}</span>` + (v.ex ? `<span class="x">${esc(v.ex)}</span>` : ''),
+    line: v => `<li><b>${esc(v.en)}</b> – ${esc(v.de)}</li>`,
+    hardWord: 'schwer', firstWord: 'beim ersten Mal gewusst.'
+  });
+  function syncSeg(){
+    document.querySelectorAll('#vUnit button').forEach(b => b.setAttribute('aria-pressed', b.dataset.u === vs.u ? 'true' : 'false'));
+    document.querySelectorAll('#vDir button').forEach(b => b.setAttribute('aria-pressed', b.dataset.d === vs.d ? 'true' : 'false'));
+  }
+  document.getElementById('vUnit').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; vs.u = b.dataset.u; save('eh-vocab-v1', vs); syncSeg(); renderVList(); vT.start(vItems()); });
+  document.getElementById('vDir').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; vs.d = b.dataset.d; save('eh-vocab-v1', vs); syncSeg(); vT.start(vItems()); });
+  syncSeg();
+  renderVList();
+  vT.start(vItems());
+
+  /* ---------- Irregular verbs ---------- */
+  const V = [
+    ['be','was / were','been','sein'],['become','became','become','werden'],['begin','began','begun','beginnen'],['blow','blew','blown','blasen, wehen'],
+    ['break','broke','broken','brechen, kaputt machen'],['bring','brought','brought','bringen'],['build','built','built','bauen'],['buy','bought','bought','kaufen'],
+    ['catch','caught','caught','fangen'],['choose','chose','chosen','wählen, aussuchen'],['come','came','come','kommen'],['cut','cut','cut','schneiden'],
+    ['do','did','done','tun, machen'],['drink','drank','drunk','trinken'],['drive','drove','driven','(Auto) fahren'],['eat','ate','eaten','essen'],
+    ['fall','fell','fallen','fallen'],['feel','felt','felt','fühlen'],['find','found','found','finden'],['fly','flew','flown','fliegen'],
+    ['forget','forgot','forgotten','vergessen'],['forgive','forgave','forgiven','vergeben, verzeihen'],['get','got','got','bekommen'],['give','gave','given','geben'],
+    ['go','went','gone','gehen, fahren'],['grow','grew','grown','wachsen'],['have','had','had','haben'],['hear','heard','heard','hören'],
+    ['hit','hit','hit','treffen, schlagen'],['hold','held','held','halten'],['keep','kept','kept','behalten'],['know','knew','known','wissen, kennen'],
+    ['leave','left','left','verlassen, weggehen'],['let','let','let','lassen'],['lose','lost','lost','verlieren'],['make','made','made','machen'],
+    ['meet','met','met','treffen'],['pay','paid','paid','bezahlen'],['put','put','put','legen, stellen'],['read','read','read','lesen'],
+    ['ride','rode','ridden','reiten, (Rad) fahren'],['run','ran','run','laufen, rennen'],['say','said','said','sagen'],['see','saw','seen','sehen'],
+    ['sell','sold','sold','verkaufen'],['send','sent','sent','schicken'],['sing','sang','sung','singen'],['sit','sat','sat','sitzen'],
+    ['sleep','slept','slept','schlafen'],['speak','spoke','spoken','sprechen'],['spend','spent','spent','ausgeben, verbringen'],['stand','stood','stood','stehen'],
+    ['swim','swam','swum','schwimmen'],['take','took','taken','nehmen'],['teach','taught','taught','unterrichten'],['tell','told','told','erzählen, sagen'],
+    ['think','thought','thought','denken'],['throw','threw','thrown','werfen'],['understand','understood','understood','verstehen'],['wear','wore','worn','tragen (Kleidung)'],
+    ['win','won','won','gewinnen'],['write','wrote','written','schreiben']
+  ];
+  const iT = Trainer(document.getElementById('iTrainer'), {
+    items: () => V,
+    front: v => ({q: v[0], h: v[3]}),
+    back: v => `<span>${esc(v[0])} – ${esc(v[1])} – ${esc(v[2])}</span>`,
+    line: v => `<li><b>${esc(v[0])} – ${esc(v[1])} – ${esc(v[2])}</b> <span class="mut">(${esc(v[3])})</span></li>`,
+    hardWord: 'falsch', firstWord: 'beim ersten Mal richtig.'
+  });
+  iT.start(V);
+
+  const vb = document.getElementById('vb'), vn = document.getElementById('vn');
+  function renderVerbs(qs){
+    qs = (qs || '').trim().toLowerCase();
+    const rows = V.filter(v => !qs || v.some(f => f.toLowerCase().includes(qs)));
+    vb.innerHTML = rows.map(v => '<tr>' + v.map(f => `<td>${esc(f)}</td>`).join('') + '</tr>').join('') || '<tr><td colspan="4" class="mut">Kein Verb gefunden – vielleicht ist es regelmäßig (Verb + -ed)?</td></tr>';
+    vn.textContent = qs ? rows.length + ' von ' + V.length : V.length + ' Verben';
+  }
+  document.getElementById('vq').addEventListener('input', e => renderVerbs(e.target.value));
+  renderVerbs('');
+
+  /* ---------- Tastatur für die Karten ---------- */
+  document.addEventListener('keydown', e => {
+    const t = current === 'vocab' ? vT : current === 'verbs' ? iT : null;
+    if (!t || e.target.closest('input, textarea, select')) return;
+    const onControl = !!e.target.closest('button, a, summary');
+    if ((e.key === ' ' || e.key === 'Enter') && !onControl) { e.preventDefault(); t.reveal(); }
+    else if (e.key === 'ArrowRight' && t.isOpen()) { e.preventDefault(); t.grade(true); }
+    else if (e.key === 'ArrowLeft' && t.isOpen()) { e.preventDefault(); t.grade(false); }
+  });
+}
+</script>
+</body>
+</html>
