@@ -214,15 +214,15 @@ table{border-collapse:collapse;width:100%}
 @media(max-width:600px){.zr,.zl{grid-template-columns:minmax(0,7.5em) minmax(0,1fr)}table{font-size:15px}.vt{font-size:14px}}
 
 /* ---------- Muster: schräge Linien auf den Knöpfen ---------- */
-:root{--sl:light-dark(rgba(20,20,20,.08),rgba(255,255,255,.08));--sl-inv:light-dark(rgba(255,255,255,.22),rgba(0,0,0,.12));--sl-col:rgba(255,255,255,.2)}
+:root{--sl:light-dark(rgba(20,20,20,.035),rgba(255,255,255,.035));--sl-inv:light-dark(rgba(255,255,255,.09),rgba(0,0,0,.05));--sl-col:rgba(255,255,255,.09)}
 .lk,.pn a,.tg button,.seg button,.ask button:not(.rm),.acts button,.fin .acts button,.main a,.topics a,.tcards a{background-image:repeating-linear-gradient(-45deg,var(--sl) 0 4px,transparent 4px 13px)!important}
 .links .lk a{background-image:none!important}
 .links a.gr{background:transparent}
 .links .lk:has(a.gr){background-color:var(--soft)}
 .acts .fl,.fin .acts button:not(.sec2),.seg button[aria-pressed=true]{--sl:var(--sl-inv)}
 .acts .yes,.ask .y,.tg button[aria-pressed=true]{--sl:var(--sl-col)}
-.lk.ok{--sl:color-mix(in srgb,var(--ok) 26%,transparent)}
-.lk.no{--sl:color-mix(in srgb,var(--bad) 24%,transparent)}
+.lk.ok{--sl:color-mix(in srgb,var(--ok) 11%,transparent)}
+.lk.no{--sl:color-mix(in srgb,var(--bad) 10%,transparent)}
 @keyframes stripes{to{background-position:18.385px 0}}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
   .lk:hover,.pn a:hover,.tg button:hover,.seg button:hover,.ask button:not(.rm):hover,.acts button:hover,.fin .acts button:hover,.main a:hover,.topics a:hover,.tcards a:hover{animation:stripes .9s linear infinite}
